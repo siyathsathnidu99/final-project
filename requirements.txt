@@ -1,0 +1,17 @@
+# Runtime dependencies (used by Streamlit Community Cloud).
+# TensorFlow is intentionally NOT listed: it needs ~1 GB of RAM, which exceeds the free
+# hosting tier. The app detects it automatically and only offers the Keras autoencoder
+# when it is installed (see requirements-dev.txt).
+pandas
+numpy
+scikit-learn
+shap
+lime
+networkx
+pyvis
+streamlit>=1.67
+matplotlib
+seaborn
+faker
+tabulate
+reportlab
